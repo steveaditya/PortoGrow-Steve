@@ -1,0 +1,156 @@
+:root {
+    :root {
+        --dark-blue: #0E0F23; 
+        --white: #FFFFFF; 
+        --light-yellow: #FFD100; 
+        --teal: #18E0D5; 
+        --jet: #333533;
+        --dark-grey: #555555;
+      }
+  }
+
+.sidebar-brand {
+    background-color: var(--dark-blue);
+}
+
+.navbar-nav {
+    background-color: var(--dark-blue);
+}
+
+.nav-item.active {
+    background-color: var(--light-yellow);
+}
+
+.nav-item {
+    background-color: var(--dark-blue); 
+}
+
+.bg-blue-custom {
+    background-color: var(--dark-blue);
+    background-size: cover;
+}
+
+.sidebar-brand-text{
+    color:var(--light-yellow);
+}
+
+.bg-yellow{
+    background-color:var(--light-yellow);
+}
+
+.btn.btn-yellow {
+    background-color: var(--dark-blue);
+    color:var(--light-yellow);
+}
+
+.btn.btn-primary {
+    background-color: var(--light-yellow) !important;
+}
+
+.bg-blue {
+    background-color: var(--dark-blue); 
+    color: var(--light-yellow);
+}
+
+.fas {
+    color:var(--light-yellow);
+}
+/* 
+.fas.fa-search {
+    color:var(--dark-blue);
+} */
+
+.input-group-append1{
+    background-color: var(--light-yellow) !important;
+}
+
+.text-yellow {
+    color:var(--light-yellow);
+}
+
+.text-blue {
+    color:var(--dark-blue);
+}
+
+.border-left-custom1 {
+    border-left: 5px solid #02716c !important;
+}
+
+.border-left-custom2 {
+    border-left: 5px solid #0E0F23 !important;
+}
+
+.border-left-custom3 {
+    border-left: 5px solid #4682B4 !important;
+}
+
+.border-left-custom4 {
+    border-left: 5px solid #FFC067 !important;
+}
+
+.border-left-custom5 {
+    border-left: 5px solid #FFD100 !important;
+}
+
+.text-custom1 {
+    color: #02716c;
+}
+
+.text-custom2 {
+    color: #0E0F23;
+}
+
+.text-custom3 {
+    color: #4682B4;
+}
+
+.text-custom4 {
+    color: #FFC067;
+}
+
+.text-custom5 {
+    color: #FFD100;
+}
+
+.news-item {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.news-content {
+    display: flex;
+    flex-direction: column;
+}
+.news-title {
+    font-size: 18px;
+    margin: 0;
+    font-weight: bold;
+    color: var(--dark-blue);
+}
+.news-detail {
+    font-size: 14px;
+    color: #6c757d;
+    margin-top: 5px;
+    white-space: nowrap;
+}
+
+#sidebarToggle {
+    width: 50px;
+    height: 20px;
+    border-radius: 10px;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+}
+
+#sidebarToggle::before,
+#sidebarToggle::after {
+    content: none !important;
+}
+
+.coin-title {
+    font-size: 18px;
+    margin: 0;
+    font-weight: bold;
+    color: var(--dark-blue);
+}
+

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>PortoGrow - Dashboard</title>
+
+    <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@200..800&display=swap" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/sb-admin-2.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --dark-blue: #0E0F23; 
+            --white: #FFFFFF; 
+            --light-yellow: #FFD100; 
+            --teal: #18E0D5; 
+            --jet: #333533;
+        }
+
+        body {
+            font-family: 'Oxanium';
+            background-color: var(--dark-blue);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .collapse-item {
+            font-family: 'Oxanium';
+        }
+
+        .card {
+            background: var(--white);
+            border-radius: 28px;
+            padding: 20px;
+            width: 400px;
+            height: 500px;
+            text-align: center;
+        }
+
+        .card img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            margin-left: 122px
+        }
+
+        .card p {
+            margin-bottom: 100px;
+        }
+
+        .card button {
+            background: var(--light-yellow);
+            color: var(--dark-blue);
+            font-weight:600;
+            border: var(--white);
+            border-radius: 5px;
+            padding: 8px 16px;
+            width: 100px;
+            cursor: pointer;
+            margin-top: 15px;
+            font-size: 14px;
+            margin-left : 122px
+          }
+        
+          
+        .card button:hover {
+            background: var(--dark-blue);
+            color: var(--light-yellow);
+        }
+
+     
+    </style>
+
+</head>
+<body>
+    <div class="card">
+        <img src="img/undraw_profile.svg" alt="Profile Image">
+        <h2><b style="color: var(--dark-blue)">Steve Aditya</b></h2>
+        <hr>
+        <div class="group">
+            <label for="pass" class="label">Email Address</label>
+        </div>
+        <p style="color: var(--dark-blue)"> steveaditya@gmail.com</p>
+        <button onclick="goBack()" style="background-color:--dark-blue">Back</button>
+      </div>
+    
+    <script>
+        function goBack() {
+            window.location.href = "index.html"; 
+        }
+    </script>
+</body>
+</html>
